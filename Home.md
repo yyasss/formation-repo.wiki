@@ -51,3 +51,7 @@ export const COLLECTION: Item[] = [
     state: State.LIVREE
   }
 ];
+
+configuration tslint: 
+
+Codelizer.js
