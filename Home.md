@@ -13,3 +13,11 @@
 - Services
 - Observable
 
+Pour rafraîchir un tableau éviter la librairie angular material, utiliser plutôt ng-bootstrap,   
+
+
+Génération de documentation automatique : 
+
+http://compodoc.app
+
+Ensuite télécharger via npm.
