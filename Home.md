@@ -1,10 +1,10 @@
-### Home
+## Home
 
 ***
 
-Formation Angular du 30/07/2018 :
+### Formation Angular du 30/07/2018 :
  
-Programme : 
+### Programme : 
 
 - Architecture
 - Components
