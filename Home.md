@@ -25,3 +25,29 @@ Ensuite télécharger via npm.
 ### Tests unitaire : 
 
 ng test 
+
+### Création de constantes : 
+
+export const COLLECTION: Item[] = [
+  {
+    id: 'ssdpks',
+    name: 'Yassine',
+    reference: '1234',
+    deliveryDate: 'iso',
+    state: State.ALIVRER
+  },
+  {
+    id: 'ssdpks',
+    name: 'Yuzhu',
+    reference: '1234',
+    deliveryDate: 'iso',
+    state: State.ENCOURS
+  },
+  {
+    id: 'ssdpks',
+    name: 'Dominique',
+    reference: '1234',
+    deliveryDate: 'iso',
+    state: State.LIVREE
+  }
+];
