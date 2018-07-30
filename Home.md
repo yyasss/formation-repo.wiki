@@ -52,6 +52,6 @@ export const COLLECTION: Item[] = [
   }
 ];
 
-configuration tslint: 
+### configuration tslint: 
 
 Codelizer.js
