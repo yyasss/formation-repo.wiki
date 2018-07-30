@@ -55,3 +55,7 @@ export const COLLECTION: Item[] = [
 ### configuration tslint: 
 
 Codelizer.js
+
+### Règles : 
+
+On peut déclarer des variable en private cependant si on veut l'utiliser dans son template toujours en public
