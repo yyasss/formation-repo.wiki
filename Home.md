@@ -61,3 +61,9 @@ Codelizer.js
 - On peut déclarer des variable en private cependant si on veut l'utiliser dans son template toujours en public
 - Création de constantes : enums
 - utiliser un selector à l'extérieur de son module (dans tous les autres) le mettre dans exports: [headerComponent]
+- afterviewInit si on veut modifier le dome, car il faut charger avant la vue, elle est chargé après onInit et onChanges
+- Créer des interfaces pour simuler les entites.
+- pour utiliser des raccourci html avec "emmet"
+- rem 1.5 la taille du navigateur, efficace pour les margin padding, pour avori quelque chose de repsonsive
+- De préférence mettre tout dans le styles.css si connaissance en css limité.
+- initialiser les margin (left, right, top) des block  (ex: card) à 1rem. puis mettre le tout dans un container.
