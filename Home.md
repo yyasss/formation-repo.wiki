@@ -67,3 +67,5 @@ Codelizer.js
 - rem 1.5 la taille du navigateur, efficace pour les margin padding, pour avori quelque chose de repsonsive
 - De préférence mettre tout dans le styles.css si connaissance en css limité.
 - initialiser les margin (left, right, top) des block  (ex: card) à 1rem. puis mettre le tout dans un container.
+
+### Bonnes pratiques CSS : 
