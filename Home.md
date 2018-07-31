@@ -69,3 +69,15 @@ Codelizer.js
 - initialiser les margin (left, right, top) des block  (ex: card) à 1rem. puis mettre le tout dans un container.
 
 ### Bonnes pratiques CSS : 
+
+- poids des selector : 
+     - selector simple = ex: h1{}
+     - selector de classe = .class
+     - selector d'attribut = [src]
+     - pseudo selector = ex: :hover
+     - selector d'id = #id
+
+// Plus on cible plus le poids est important. selector de classe > selector simple.
+// La bonne pratique consiste à encapsuler dans d'autres blocks ex: body>header
+// header est encapsuler dans body.
+// Au lieu de #id il vaut mieux utiliser [id="id"] qui est moins lourd.
