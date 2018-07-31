@@ -77,7 +77,6 @@ Codelizer.js
      - pseudo selector = ex: :hover
      - selector d'id = #id
 
-// Plus on cible plus le poids est important. selector de classe > selector simple.
-// La bonne pratique consiste à encapsuler dans d'autres blocks ex: body>header
-// header est encapsuler dans body.
-// Au lieu de #id il vaut mieux utiliser [id="id"] qui est moins lourd.
+Plus on cible plus le poids est important. selector de classe > selector simple.La bonne pratique consiste à encapsuler dans d'autres blocks ex: body>header
+Header est encapsuler dans body.
+Au lieu de #id il vaut mieux utiliser [id="id"] qui est moins lourd.
