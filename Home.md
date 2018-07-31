@@ -58,4 +58,6 @@ Codelizer.js
 
 ### Règles : 
 
-On peut déclarer des variable en private cependant si on veut l'utiliser dans son template toujours en public
+- On peut déclarer des variable en private cependant si on veut l'utiliser dans son template toujours en public
+- Création de constantes : enums
+- utiliser un selector à l'extérieur de son module (dans tous les autres) le mettre dans exports: [headerComponent]
