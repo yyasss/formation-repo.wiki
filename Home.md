@@ -92,3 +92,10 @@ Au lieu de #id il vaut mieux utiliser [id="id"] qui est moins lourd.
 Plus l'application grossit plus elle met du temps.
 A VOIR.
 
+### Routing : 
+
+- data: {}  permet de modifier les metadata des pages html, comme le title etc...
+- enableTracing permet de tracer chaque events (une route produit des events pour vérifier les guard, resolver etc..) pour permettre de voir si une erreur c'est produite dans la console comme un token recuperer au mauvais moment.
+- routerLinkActive permet de rendre active (en surbrillance) l'url sur laquelle on se trouve dans le header par exemple.
+- pour créer un systeme de routing à l'interieur d'un path on utilise "children" te mettre les path etc..
+Ensuite il faudra réutiliser la balise <router-outlet> dans le composant parent.
