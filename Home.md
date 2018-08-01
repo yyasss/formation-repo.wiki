@@ -99,3 +99,6 @@ A VOIR.
 - routerLinkActive permet de rendre active (en surbrillance) l'url sur laquelle on se trouve dans le header par exemple.
 - pour créer un systeme de routing à l'interieur d'un path on utilise "children" te mettre les path etc..
 Ensuite il faudra réutiliser la balise <router-outlet> dans le composant parent.
+- Pour chaque component il préférable d'avoir un module.routing afin d'alleger le app.routing.
+Il faut utiliser cette fois ci RouterModule.forchild(appRoutes) et de l'importer dans le module correspondant.
+-  LazyLoading : on utilise pour cela loadChildren.
