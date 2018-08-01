@@ -107,3 +107,8 @@ Il faut utiliser cette fois ci RouterModule.forchild(appRoutes) et de l'importer
 
 2 types : chaud ou froid
 Voir : reactivex pour plus d'infos.
+
+
+Astuce html : 
+
+$event.stopPropagation permet de stopper si on a deux boutons superposés pour interrompre le bouillonnement. 
