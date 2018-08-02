@@ -109,6 +109,10 @@ Il faut utiliser cette fois ci RouterModule.forchild(appRoutes) et de l'importer
 Voir : reactivex pour plus d'infos.
 
 
-Astuce html : 
+### Astuce html : 
 
 $event.stopPropagation permet de stopper si on a deux boutons superposés pour interrompre le bouillonnement. 
+
+
+### Base de donnée Firebase : 
+
