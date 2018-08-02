@@ -124,3 +124,9 @@ répondre aux questions. directory dist/nomApplication
 Il créera deux fichier firebase.json et firebasc, si une erreur est survenu au questionnaire suprimmer juste ces deux fichier et recommencer le firebase init
 Ensuite créer une base de donnée dans firebase (database)
 télécharger angularfire2
+
+
+### Observable 02 : 
+
+Si on utilise un Observable il faut souscrire et unsubscribe dans le (ngOndestroy).
+Sinon on peut utiliser le pipe | async et envoyer directement l'observable sans y souscrire
