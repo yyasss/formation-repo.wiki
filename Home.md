@@ -115,4 +115,9 @@ $event.stopPropagation permet de stopper si on a deux boutons superposés pour i
 
 
 ### Base de donnée Firebase : 
-
+sur le site de firebase créer un nouveau projet.
+faire un npm install -g firebase-tools, puis :
+- firebase login
+faire un build --prod, puis : 
+- firebase init (choisir "hosting" avec espace)
+- firebase 
