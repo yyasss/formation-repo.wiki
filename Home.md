@@ -117,7 +117,10 @@ $event.stopPropagation permet de stopper si on a deux boutons superposés pour i
 ### Base de donnée Firebase : 
 sur le site de firebase créer un nouveau projet.
 faire un npm install -g firebase-tools, puis :
-- firebase login
-faire un build --prod, puis : 
+- firebase login, faire un build --prod, puis : 
 - firebase init (choisir "hosting" avec espace)
-- firebase 
+
+répondre aux questions. directory dist/nomApplication
+Il créera deux fichier firebase.json et firebasc, si une erreur est survenu au questionnaire suprimmer juste ces deux fichier et recommencer le firebase init
+Ensuite créer une base de donnée dans firebase (database)
+télécharger angularfire2
