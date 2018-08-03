@@ -129,4 +129,5 @@ télécharger angularfire2
 ### Observable 02 : 
 
 Si on utilise un Observable il faut souscrire et unsubscribe dans le (ngOndestroy).
-Sinon on peut utiliser le pipe | async et envoyer directement l'observable sans y souscrire
+Sinon on peut utiliser le pipe | async et envoyer directement l'observable sans y souscrire.
+Il est conseillé d'utiliser le plus souvent le BehaviourSubject.
